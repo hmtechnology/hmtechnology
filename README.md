@@ -18,6 +18,8 @@ I'm Nicola De Palma, a web and marketing consultant in Genoa, Italy. I design an
 - [**Store Hours Checker**](https://github.com/hmtechnology/woocommerce-store-hours-checker-plugin) stops WooCommerce orders while the shop is closed, and tells customers why.
 - [**User Approval**](https://github.com/hmtechnology/woocommerce-user-approval-plugin) lets new WooCommerce customers in only after an admin approves them.
 - [**Hide Products per User**](https://github.com/hmtechnology/woocommerce-hide-products-per-user-individually-plugin) hides the product categories you choose, customer by customer.
+- [**Custom Pricing**](https://github.com/hmtechnology/woocommerce-custom-pricing-plugin) gives each WooCommerce customer the prices you agreed with them, and sells some products only on request.
+- [**Mapbox Shortcode**](https://github.com/hmtechnology/mapbox-shortcode-wordpress-plugin) puts your locations on a map that loads only when the visitor asks for it.
 
 ### Write to me
 
