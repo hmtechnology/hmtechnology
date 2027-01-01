@@ -1,9 +1,4 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./intro-fermo.svg">
-  <img src="./intro.svg" width="100%" alt="Scattered pieces come together into the letter N with a full stop, next to the words: From chaos to system.">
-</picture>
-
-<picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./tavola-telefono-ferma.svg">
   <source media="(max-width: 600px)" srcset="./tavola-telefono.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./tavola-ferma.svg">
